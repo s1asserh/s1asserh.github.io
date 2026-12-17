@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乐涯影视在线观看_乐涯影视高清免费观看_乐涯影视官网资源平台</title>
+<meta name="description" content="乐涯影视在线观看官网，提供乐涯影视海量高清电影、剧集、纪录片在线观看入口，片单每日更新，多端流畅播放，影迷交流与观影指南一站获取。">
+<meta name="keywords" content="乐涯影视在线观看,乐涯影视,高清影视,在线观影">
+<meta name="theme-color" content="#123b8f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "乐涯影视在线观看",
+  "alternateName": "乐涯影视",
+  "url": "https://www.leya-film.example/",
+  "description": "乐涯影视在线观看官网，提供海量高清电影、剧集与纪录片在线观看入口与观影指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "乐涯影视",
+    "slogan": "把好故事带到每个屏幕"
+  }
+}
+</script>
+<style>
+:root{
+  --blue:#123b8f;
+  --blue-2:#1f5fd6;
+  --glow:#3f8cff;
+  --ink:#15213b;
+  --ink-2:#4a5875;
+  --line:#dbe4f5;
+  --bg:#f4f7fd;
+  --card:#ffffff;
+  --accent:#ff7a45;
+  --accent-2:#ffb15c;
+  --ok:#1f9e73;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,59,143,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--blue);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0;color:#fff}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,247,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--blue);letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.95rem;
+  background:linear-gradient(135deg,var(--blue-2),var(--glow));box-shadow:0 6px 16px rgba(31,95,214,.35)
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;font-weight:500
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e6eefc;color:var(--blue)}
+.nav-links a.active{background:var(--blue);color:#fff}
+.burger{
+  margin-left:auto;display:none;width:44px;height:40px;border:1px solid var(--line);
+  border-radius:10px;background:#fff;cursor:pointer;padding:0;align-items:center;justify-content:center;flex-direction:column;gap:4px
+}
+.burger span{width:20px;height:2px;background:var(--blue);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0d2c6b 0%,var(--blue) 45%,#1f5fd6 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 85% 10%,rgba(63,140,255,.45),transparent 70%),
+             radial-gradient(500px 260px at 10% 90%,rgba(255,122,69,.28),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:clamp(2rem,5vw,4rem) 0}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{color:#d6e3ff;font-size:clamp(1rem,1.6vw,1.1rem);max-width:34em}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 1.6rem}
+.hero-tags span{
+  font-size:.82rem;padding:.3rem .75rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eaf1ff
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  padding:.78rem 1.4rem;border-radius:12px;font-size:.98rem;font-weight:600;font-family:inherit;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(255,122,69,.35)}
+.btn-primary:hover{background:#ff672b;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:20px;box-shadow:0 24px 50px rgba(6,22,60,.45);aspect-ratio:16/11;object-fit:cover}
+.play-badge{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.92);
+  display:grid;place-items:center;color:var(--blue);font-size:1.4rem;
+  box-shadow:0 0 0 12px rgba(255,255,255,.18);animation:pulse 2.6s infinite
+}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 10px rgba(255,255,255,.16)}50%{box-shadow:0 0 0 20px rgba(255,255,255,.06)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;padding:0;margin:2.2rem 0 0}
+.stats li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.8rem;text-align:center}
+.stats b{display:block;font-size:1.35rem;color:#fff}
+.stats small{color:#c9d9ff;font-size:.78rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--blue-2);
+  background:#e6eefc;padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem
+}
+.sec-head h2{color:var(--ink)}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(18,59,143,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d6f7}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem}
+.card-body h3{margin-bottom:.4rem;font-size:1.05rem}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0 0 .8rem}
+.meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2)}
+.meta span{background:#eef3fd;padding:.15rem .55rem;border-radius:6px}
+.tag{display:inline-block;font-size:.75rem;color:var(--blue);background:#e6eefc;padding:.1rem .5rem;border-radius:6px;margin:0 .35rem .35rem 0}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.18s
+}
+.chip:hover{border-color:var(--blue-2);color:var(--blue)}
+.chip.active{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600}
+.search-box{position:relative;margin-left:auto;min-width:230px;flex:1 1 230px;max-width:320px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink)
+}
+.search-box input:focus{outline:2px solid rgba(63,140,255,.4);border-color:var(--blue-2)}
+.search-box::before{content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:1.1rem}
+.no-result{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:12px;color:var(--ink-2);text-align:center}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.feature-list li{display:flex;gap:.8rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.feature-list .ico{
+  flex:0 0 38px;height:38px;border-radius:10px;display:grid;place-items:center;font-size:1.1rem;
+  background:linear-gradient(135deg,#e6eefc,#d6e6ff);color:var(--blue)
+}
+.feature-list b{display:block;font-size:.98rem}
+.feature-list small{color:var(--ink-2);font-size:.86rem}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.6rem;list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-2.07rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--blue-2);box-shadow:0 0 0 4px rgba(63,140,255,.15)
+}
+.timeline b{display:block;color:var(--blue)}
+.timeline small{color:var(--ink-2)}
+.timeline p{margin:.3rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit
+}
+.faq-q:hover{color:var(--blue-2)}
+.faq-q .arr{transition:transform .25s;color:var(--blue-2)}
+.faq-item.open .faq-q .arr{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a p{padding:0 1.15rem 1rem;margin:0}
+
+/* community */
+.cta-band{
+  background:linear-gradient(115deg,var(--blue) 0%,#1f5fd6 60%,#3f8cff 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow)
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d9e5ff;margin:0}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* footer */
+footer.site{background:#0e1e42;color:#b9c8e6;margin-top:2rem;padding:3rem 0 1.4rem;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .9rem}
+footer.site a{color:#b9c8e6}
+footer.site a:hover{color:var(--accent-2)}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fa4cc}
+.foot-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.foot-tags span{font-size:.78rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:.15rem .55rem;border-radius:6px}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#0e1e42;color:#fff;padding:.75rem 1.3rem;border-radius:10px;font-size:.9rem;z-index:200;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:.28s
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,22,48,.6);display:none;place-items:center;z-index:190;padding:1rem
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 30px 60px rgba(0,0,0,.3)
+}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-box .btn{margin-top:.6rem}
+.modal-close{
+  float:right;border:0;background:#eef3fd;color:var(--ink-2);width:32px;height:32px;border-radius:50%;
+  cursor:pointer;font-size:1rem
+}
+
+/* like / copy */
+.mini-bar{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .7rem;font-size:.82rem;
+  color:var(--ink-2);cursor:pointer;font-family:inherit;display:inline-flex;gap:.35rem;align-items:center;transition:.18s
+}
+.mini:hover{border-color:var(--blue-2);color:var(--blue)}
+.mini.on{background:#ffece4;border-color:var(--accent);color:#d1500f;font-weight:600}
+
+/* back to top */
+#top-btn{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--blue);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(18,59,143,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:80
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{background:var(--blue-2)}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding-top:2.4rem}
+  .hero-visual{order:-1;max-width:560px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;padding:.6rem 1rem 1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 30px rgba(18,59,143,.12);margin:0
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .search-box{margin-left:0;max-width:none}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+  .hero-cta .btn{flex:1 1 auto;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#hero" aria-label="乐涯影视在线观看首页">
+      <span class="mark" aria-hidden="true">乐</span>乐涯影视在线观看
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#hero" class="active">首页</a>
+      <a href="#picks">精选片单</a>
+      <a href="#guide">观影指南</a>
+      <a href="#news">影视资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>乐涯影视在线观看，把<em>好故事</em>带到每一块屏幕</h1>
+        <p class="lead">乐涯影视在线观看是一个以观影体验为核心的影视资源平台。我们围绕电影、剧集、纪录片与短片四大板块，整理清晰易读的片单与观影指南，让每一次点击都有方向，让每一段夜色都有人陪伴。</p>
+        <div class="hero-tags">
+          <span>海量片单每日更新</span>
+          <span>多端流畅播放</span>
+          <span>分类清晰易检索</span>
+          <span>影迷社区交流</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#picks">浏览精选片单 →</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本站</button>
+        </div>
+        <ul class="stats">
+          <li><b>12,600+</b><small>在架影视条目</small></li>
+          <li><b>38</b><small>细分题材分类</small></li>
+          <li><b>96%</b><small>播放流畅度评分</small></li>
+          <li><b>9.2</b><small>影迷满意度</small></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="乐涯影视在线观看首页展示的影院大银幕与观影氛围" width="900" height="620" loading="eager">
+        <span class="play-badge" aria-hidden="true">▶</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选片单 -->
+  <section id="picks">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">精选片单</span>
+        <h2>乐涯影视在线观看本周精选，按题材与心情慢慢挑</h2>
+        <p>片单由乐涯影视编辑组按口碑、讨论度与播放完成率综合整理。你可以用下方的筛选标签快速定位题材，也可以用搜索框直接过滤片名与关键词。</p>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="片单筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="movie" type="button">电影</button>
+        <button class="chip" data-cat="series" type="button">剧集</button>
+        <button class="chip" data-cat="doc" type="button">纪录片</button>
+        <button class="chip" data-cat="short" type="button">短片</button>
+        <div class="search-box">
+          <label for="pickSearch" class="skip">搜索片单</label>
+          <input id="pickSearch" type="search" placeholder="搜索片名、题材或导演" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="pickGrid">
+        <article class="card reveal" data-cat="movie" data-key="雾港来信 剧情 都市 悬疑 林知远">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="电影《雾港来信》海报风格的港口夜景与灯光" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>一封迟到十二年的信，让两代人在同一个港口重新相遇。城市光影与克制叙事交织，是乐涯影视在线观看近期讨论度最高的剧情长片之一。</p>
+            <div class="meta"><span>电影</span><span>剧情 / 悬疑</span><span>128 分钟</span></div>
+            <div class="mini-bar">
+              <button class="mini like" type="button"><span aria-hidden="true">♡</span> 点赞 <b>214</b></button>
+              <button class="mini fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="series" data-key="长街灯火 剧集 都市 家庭 苏晚">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="剧集《长街灯火》对应的城市夜间街景与暖色路灯" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>以一条老街的十二户人家为线索，讲述二十年间的聚散。节奏温润，适合在深夜打开乐涯影视在线观看，一集一集看下去。</p>
+            <div class="meta"><span>剧集</span><span>都市 / 家庭</span><span>共 24 集</span></div>
+            <div class="mini-bar">
+              <button class="mini like" type="button"><span aria-hidden="true">♡</span> 点赞 <b>389</b></button>
+              <button class="mini fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="doc" data-key="山脊之上 纪录片 自然 地理 陈屿">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="纪录片《山脊之上》中的高山雪线与晨雾自然景观" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>山脊之上</h3>
+            <p>四季跟拍一支高原巡护队，镜头安静而有力量。影片在乐涯影视在线观看上线后，连续三周进入纪录片播放榜前列。</p>
+            <div class="meta"><span>纪录片</span><span>自然 / 人文</span><span>6 集</span></div>
+            <div class="mini-bar">
+              <button class="mini like" type="button"><span aria-hidden="true">♡</span> 点赞 <b>176</b></button>
+              <button class="mini fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="short" data-key="十七分钟 短片 实验 青春 叶青">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="短片《十七分钟》的影院放映厅与观众剪影" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>十七分钟</h3>
+            <p>全片只有一个长镜头，讲述一次未曾说出口的告别。短片单元是乐涯影视在线观看颇具特色的板块，适合碎片时间观看。</p>
+            <div class="meta"><span>短片</span><span>实验 / 青春</span><span>17 分钟</span></div>
+            <div class="mini-bar">
+              <button class="mini like" type="button"><span aria-hidden="true">♡</span> 点赞 <b>98</b></button>
+              <button class="mini fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="movie" data-key="雨季放映厅 电影 爱情 文艺 周青禾">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="电影《雨季放映厅》里雨窗与老式放映机的文艺画面" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>雨季放映厅</h3>
+            <p>一家老电影院在拆迁前最后营业的三十天，放映员与常客们各自的故事缓缓展开。文艺向观众的乐涯影视在线观看必看片目。</p>
+            <div class="meta"><span>电影</span><span>爱情 / 文艺</span><span>112 分钟</span></div>
+            <div class="mini-bar">
+              <button class="mini like" type="button"><span aria-hidden="true">♡</span> 点赞 <b>263</b></button>
+              <button class="mini fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="series" data-key="第七码头 剧集 悬疑 犯罪 顾清">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="剧集《第七码头》的夜雾码头与集装箱灯影" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>一桩旧案牵出码头三十年的秘密，叙事采用双时间线交替推进。喜欢推理的观众可以在乐涯影视在线观看按集梳理线索。</p>
+            <div class="meta"><span>剧集</span><span>悬疑 / 犯罪</span><span>共 16 集</span></div>
+            <div class="mini-bar">
+              <button class="mini like" type="button"><span aria-hidden="true">♡</span> 点赞 <b>341</b></button>
+              <button class="mini fav" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的片单，试试更换关键词，例如“悬疑”“纪录片”“短片”。</p>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="kicker">观影指南</span>
+          <h2>在乐涯影视在线观看，如何更快找到想看的那一部</h2>
+          <p>乐涯影视在线观看把“找片”这件事拆成四步：先确定心情，再确定时长，然后选择题材，最后看口碑与讨论。我们不做无穷无尽的推荐流，而是把分类、标签、片单和搜索四种入口做得足够清楚，让你在两分钟内完成从“不知道看什么”到“开始播放”的过渡。</p>
+          <p>页面上方的片单区支持题材筛选与关键词搜索，输入片名、导演或题材即可即时过滤；每张卡片下方的点赞与收藏按钮，会真实记录你的操作状态，方便下次回来继续挑。</p>
+        </div>
+        <ul class="feature-list reveal">
+          <li>
+            <span class="ico" aria-hidden="true">◉</span>
+            <div><b>分类入口清晰</b><small>按电影、剧集、纪录片、短片四大类组织，再细分题材与时长，绝不把内容混在一起。</small></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">▤</span>
+            <div><b>片单随心情切换</b><small>深夜治愈、通勤短打、周末长片、亲子共看，乐涯影视在线观看按场景打包片单。</small></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">⌕</span>
+            <div><b>搜索即点即滤</b><small>关键词支持片名、导演、演员与题材，输入时卡片即时筛选，无需刷新页面。</small></div>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">✓</span>
+            <div><b>播放体验稳定</b><small>多码率自适应，弱网环境自动降级，尽量保证乐涯影视在线观看的连续性。</small></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影视资讯 / 时间线 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">影视资讯</span>
+        <h2>乐涯影视在线观看近期动态与片单更新记录</h2>
+        <p>我们按周记录片单调整、专题上线与编辑推荐思路，方便你了解乐涯影视在线观看的内容节奏。</p>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <b>12 月 1 日 · 冬季治愈专题上线</b>
+          <small>专题策划组</small>
+          <p>集合 26 部节奏舒缓、画面温暖的作品，覆盖电影与短剧两个板块，专题页内可直接筛选时长。</p>
+        </li>
+        <li>
+          <b>11 月 24 日 · 纪录片单元扩充</b>
+          <small>内容运营组</small>
+          <p>新增自然、人文、手工艺三类纪录片共 40 余部，并同步更新了每部作品的观看建议与适龄提示。</p>
+        </li>
+        <li>
+          <b>11 月 18 日 · 搜索体验升级</b>
+          <small>产品组</small>
+          <p>乐涯影视在线观看的站内搜索支持导演与演员名称联想，片单页筛选结果与搜索关键词保持一致。</p>
+        </li>
+        <li>
+          <b>11 月 9 日 · 短片扶持计划第二期</b>
+          <small>编辑组</small>
+          <p>新增 18 部青年创作者短片，题材涵盖实验影像、城市记录与青春叙事，全部附带创作手记简介。</p>
+        </li>
+        <li>
+          <b>10 月 30 日 · 播放器流畅度优化</b>
+          <small>技术组</small>
+          <p>针对移动网络优化起播速度与缓冲策略，乐涯影视在线观看在弱网环境下的中断率明显下降。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 影迷社区 -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=700&q=70" alt="乐涯影视影迷社区线下观影交流活动的观众席位" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>观影团 · 每月一场</h3>
+            <p>乐涯影视在线观看的影迷社群每月组织一次线上同步观影，映后由编辑整理讨论要点，形成可回看的长文与片单。</p>
+            <div class="meta"><span>社区活动</span><span>线上</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=700&q=70" alt="影迷在乐涯影视撰写观影笔记与影评的场景" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>影评投稿通道</h3>
+            <p>欢迎把你的观影笔记投递给我们。被采用的稿件会出现在专题页，并附上作者署名与推荐片单，与更多影迷见面。</p>
+            <div class="meta"><span>投稿</span><span>长期开放</span></div>
+            <div class="mini-bar">
+              <button class="mini" id="submitBtn" type="button">打开投稿入口</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=70" alt="乐涯影视在线观看的多端播放场景与屏幕设备" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <h3>多端观看说明</h3>
+            <p>手机、平板与桌面端均适配，播放进度可在同一账号内同步。乐涯影视在线观看建议在稳定网络下选择高清档位。</p>
+            <div class="meta"><span>使用说明</span><span>多端</span></div>
+            <div class="mini-bar">
+              <button class="mini copy" data-copy="https://www.leya-film.example/" type="button">复制本站链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 / CTA -->
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="kicker">关于乐涯</span>
+          <h2>我们想把乐涯影视在线观看，做成一个安静的入口</h2>
+          <p>乐涯影视在线观看由一支热爱影像的小团队维护。我们不做夸张的推荐语，也不用标题吸引点击，而是把作品信息、观看建议与片单逻辑写清楚，让你自己判断值不值得看。团队每周固定时间整理片单、校对条目信息、回复影迷来信，让内容保持可读、可查、可回访。</p>
+          <p>如果你在乐涯影视在线观看的使用过程中遇到问题，或者希望推荐一部被忽略的好作品，都可以通过下方入口告诉我们。我们会在工作日内逐条查看。</p>
+          <div class="mini-bar">
+            <button class="mini" id="reportBtn" type="button">反馈问题</button>
+            <button class="mini copy" data-copy="https://www.leya-film.example/" type="button">复制官网链接</button>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=760&q=70" alt="乐涯影视在线观看团队使用的播放器界面与影片列表" width="760" height="570" loading="lazy" class="reveal">
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">常见问题</span>
+        <h2>关于乐涯影视在线观看的高频疑问</h2>
+        <p>以下问题整理自影迷来信与社区讨论，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq reveal" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">乐涯影视在线观看需要登录才能使用吗？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>浏览片单、查看资讯与筛选搜索无需登录。若需要同步播放进度、收藏片单与参与社区讨论，则建议注册账号后使用，便于跨设备延续观看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么片单里的作品有时会调整位置？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>乐涯影视在线观看的片单按口碑、讨论度与播放完成率综合排序，数据每周更新一次，因此顺序会随读者反馈变化。长期高口碑作品会进入固定推荐位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>支持片名、导演、主演、题材与关键词组合。输入后页面会即时过滤当前片单，若没有结果会给出更换关键词的提示，不会跳转到空白页。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与影评投稿？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可通过页面中的投稿入口提交。稿件建议包含作品信息、个人观点与推荐理由，篇幅不限。编辑会在收到后一周内回复是否采用，并沟通署名与配图事宜。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">播放时出现卡顿怎么办？<span class="arr" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>建议先切换至较低清晰度档位，并确认网络环境稳定。乐涯影视在线观看会根据带宽自动调整码率，若问题持续，可通过反馈入口提交设备与网络信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2>今晚，就从乐涯影视在线观看开始一部好片</h2>
+          <p>挑一部片单里的作品，倒一杯热水，把手机调成静音。故事会替你收尾这一天。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#picks">回到片单</a>
+          <button class="btn btn-ghost" id="shareBtn2" type="button">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>乐涯影视在线观看</h4>
+        <p>一个围绕电影、剧集、纪录片与短片的观影资源整理平台。我们用清晰的分类与克制的推荐，陪你把每个夜晚交给一个好故事。</p>
+        <div class="foot-tags">
+          <span>乐涯影视</span><span>在线观看</span><span>高清影视</span><span>片单推荐</span>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hero">首页</a></li>
+          <li><a href="#picks">精选片单</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#picks">电影精选</a></li>
+          <li><a href="#picks">剧集推荐</a></li>
+          <li><a href="#picks">纪录片单元</a></li>
+          <li><a href="#picks">青年短片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">关于我们</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+          <li><a href="#contact">影评投稿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 乐涯影视在线观看 · 内容仅供观影参考与交流</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* scroll active + reveal + back to top */
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  var sections = navAnchors.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var topBtn = document.getElementById('top-btn');
+
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    topBtn.classList.toggle('show', y > 600);
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop - 120 <= y) current = sec.id;
+    });
+    if(current){
+      navAnchors.forEach(function(a){
+        a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+      });
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('pickSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key') || '')).toLowerCase();
+      var match = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && match;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* like */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.textContent = on ? '♥ ' : '♡ ';
+      showToast(on ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* favorite */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.querySelector('span').textContent = on ? '★' : '☆';
+      btn.lastChild.textContent = on ? ' 已收藏' : ' 收藏';
+      showToast(on ? '已加入收藏片单' : '已取消收藏');
+    });
+  });
+
+  /* copy */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch(err){}
+        document.body.removeChild(ta);
+        showToast('链接已复制到剪贴板');
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* share */
+  function doShare(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:'乐涯影视在线观看', text:'今晚挑一部好片，从乐涯影视在线观看开始。', url:url}).catch(function(){});
+    } else {
+      openModal('分享本站', '复制下方链接发送给朋友：' + url);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', doShare);
+  document.getElementById('shareBtn2').addEventListener('click', doShare);
+
+  /* submit */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('影评投稿入口', '请将稿件正文、作品名称与署名发送至投稿邮箱 post@leya-film.example，编辑会在一周内回复是否采用。');
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈', '请描述遇到的问题、使用设备与发生时间，发送至 support@leya-film.example，我们会尽快核查并回信。');
+  });
+
+})();
+</script>
+</body>
+</html>
